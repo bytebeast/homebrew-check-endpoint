@@ -1,0 +1,12 @@
+# brew style (test-bot --only-tap-syntax) runs actionlint with this file in
+# place of Homebrew's own, which only allows its BREW_COMMIT_CLIENT_ID var.
+config-variables:
+  - RELEASE_APP_CLIENT_ID
+paths:
+  "**/.github/workflows/autobump.yml":
+    ignore:
+      # actionlint 1.7.12's bundled metadata predates create-github-app-token's
+      # client-id input, which replaced app-id. check-endpoint's release.yml
+      # uses client-id and works.
+      - missing input "app-id" which is required
+      - input "client-id" is not defined
