@@ -1,0 +1,9 @@
+# actions/* and github/* by tag, everything else hash-pinned. Same policy as
+# bytebeast/check-endpoint.
+rules:
+  unpinned-uses:
+    config:
+      policies:
+        actions/*: ref-pin
+        github/*: ref-pin
+        "*": hash-pin
