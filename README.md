@@ -24,4 +24,5 @@ brew bump-formula-pr --no-fork --version X.Y.Z bytebeast/check-endpoint/check-en
 ```
 
 The `pycurl` resource is not bumped automatically. To move it, update `url`
-and `sha256` in the formula from <https://pypi.org/project/pycurl/#files>.
+and `sha256` in the formula to the sdist's "Source" link and hash from
+<https://pypi.org/project/pycurl/#files> (audit rejects `/packages/source/` URLs).

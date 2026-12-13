@@ -14,14 +14,14 @@ class CheckEndpoint < Formula
   depends_on "python@3.15"
 
   resource "pycurl" do
-    url "https://files.pythonhosted.org/packages/source/p/pycurl/pycurl-7.49.1.tar.gz"
+    url "https://files.pythonhosted.org/packages/53/41/6314ccca5560f04b928ef865014f54fd8fe57b14bf2cad94e368076e2754/pycurl-7.49.1.tar.gz"
     sha256 "585a18be40347ac9129efa41dec37e7250fb3f204d88be91cee77284e327a899"
   end
 
   def install
     # macOS ships its own curl-config, which would build pycurl against the
     # system libcurl (no HTTP/3). Point it at the brewed one on every platform.
-    ENV["PYCURL_CURL_CONFIG"] = Formula["curl"].opt_bin/"curl-config"
+    ENV["PYCURL_CURL_CONFIG"] = formula_opt_bin("curl")/"curl-config"
     venv = virtualenv_create(libexec, "python3.15")
     venv.pip_install resources
 
