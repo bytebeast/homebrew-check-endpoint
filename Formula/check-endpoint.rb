@@ -8,7 +8,9 @@ class CheckEndpoint < Formula
   license "MIT"
 
   depends_on "curl"
-  depends_on "openssl@3"
+  # pycurl links libssl itself. Must be the same OpenSSL curl links, or the
+  # process loads two of them. Check `brew deps curl` when curl moves.
+  depends_on "openssl@4"
   depends_on "python@3.15"
 
   resource "pycurl" do
