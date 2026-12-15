@@ -3,8 +3,8 @@ class CheckEndpoint < Formula
 
   desc "Live per-phase HTTP timing probe, curl-style"
   homepage "https://github.com/bytebeast/check-endpoint"
-  url "https://github.com/bytebeast/check-endpoint/archive/refs/tags/v4.0.3.tar.gz"
-  sha256 "665db945bdd126dee56744c8d5a9d77ad6bcc528577d2c7555612f5f7ff4d974"
+  url "https://github.com/bytebeast/check-endpoint/archive/refs/tags/v4.2.0.tar.gz"
+  sha256 "bf6716f04bcf164f77318e00c37b0f33b3f548cdad4fbb82a47d6ffcf1923654"
   license "MIT"
 
   depends_on "curl"
