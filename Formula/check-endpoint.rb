@@ -28,6 +28,8 @@ class CheckEndpoint < Formula
     inreplace "check-endpoint", %r{\A#!/usr/bin/env python3$}, "#!#{venv.root}/bin/python"
     libexec.install "check-endpoint"
     bin.install_symlink libexec/"check-endpoint"
+    bash_completion.install "contrib/completions/check-endpoint.bash" => "check-endpoint"
+    zsh_completion.install "contrib/completions/_check-endpoint"
   end
 
   test do
